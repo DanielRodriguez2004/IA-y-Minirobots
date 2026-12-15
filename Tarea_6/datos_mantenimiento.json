@@ -1,0 +1,26 @@
+{
+  "repuestos": {
+    "REP-001": {
+      "descripcion": "Rodamiento 6204",
+      "stock": 8,
+      "ubicacion": "A-01"
+    },
+    "REP-002": {
+      "descripcion": "Sello mecanico 25 mm",
+      "stock": 2,
+      "ubicacion": "A-03"
+    },
+    "REP-003": {
+      "descripcion": "Correa A-42",
+      "stock": 0,
+      "ubicacion": "B-02"
+    },
+    "REP-004": {
+      "descripcion": "Filtro de aceite",
+      "stock": 15,
+      "ubicacion": "C-01"
+    }
+  },
+  "ordenes": [],
+  "historial_fallas": []
+}
