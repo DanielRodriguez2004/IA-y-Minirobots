@@ -1,3 +1,4 @@
+
 # Taller 7 - Inteligencia Artificial Generativa
 
 Este repositorio contiene el desarrollo de los puntos 4 y 5 del Taller 7.
@@ -21,9 +22,12 @@ Se implementó un agente en Python capaz de:
 - Ubicación: `A-01`
 - Orden generada: `OT-0001`
 
-![Stock de repuestos](resultados/stock_repuestos.png)
+<img width="1440" height="720" alt="stock_repuestos" src="https://github.com/user-attachments/assets/740a9931-f099-49d8-b067-06b38477b349" />
 
-![Flujo del agente](resultados/flujo_agente_mantenimiento.png)
+
+
+<img width="2141" height="519" alt="flujo_agente_mantenimiento" src="https://github.com/user-attachments/assets/95064d6e-829d-4cb5-b9d6-adf833e01968" />
+
 
 Archivo principal: `Taller7_Punto4_Agente_Mantenimiento.ipynb`
 
@@ -44,9 +48,11 @@ Caso de prueba:
 
 El ESP32 valida la respuesta antes de ejecutar cualquier acción. Esto evita que un LLM controle directamente el hardware sin restricciones.
 
-![Arquitectura ESP32 + LLM](resultados/arquitectura_esp32_llm.png)
+<img width="2141" height="519" alt="arquitectura_esp32_llm" src="https://github.com/user-attachments/assets/de743356-aad5-4c3b-851f-537c2064da6a" />
 
-![Resultado ESP32 + LLM](resultados/resultado_esp32_llm.png)
+
+<img width="1242" height="612" alt="resultado_esp32_llm" src="https://github.com/user-attachments/assets/e7fd4712-10ae-4708-8799-e2e4abdbabc0" />
+
 
 ### Restricciones principales
 
